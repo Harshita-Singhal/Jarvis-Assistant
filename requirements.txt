@@ -1,0 +1,25 @@
+# Architecture & Async
+httpx>=0.27.0
+python-dotenv
+pydantic>=2.0
+pydantic-settings
+
+# UI & OS Hands
+rich>=13.0.0
+opencv-python
+mss
+pillow
+psutil
+pyautogui
+pyperclip
+python-docx
+openpyxl
+python-pptx
+
+# Lightweight Voice & Ears
+openwakeword>=0.6.0
+edge-tts
+sounddevice
+numpy<2.0.0
+onnxruntime
+pygame

@@ -1,0 +1,91 @@
+{
+    "tasks": {
+        "1": {
+            "content": "Trip to Kuala Lumpur: Pending Itinerary Selection",
+            "status": "pending",
+            "due": "Next Week",
+            "subtasks": [
+                {
+                    "id": "1.1",
+                    "content": "Day 1: Visit Petronas Twin Towers and Batu Caves",
+                    "status": "pending"
+                },
+                {
+                    "id": "1.2",
+                    "content": "Day 2: Explore Merdeka Square and Kuala Lumpur Tower",
+                    "status": "pending"
+                },
+                {
+                    "id": "1.3",
+                    "content": "Day 3: Visit National Museum and shop at Central Market",
+                    "status": "pending"
+                },
+                {
+                    "id": "1.4",
+                    "content": "Day 1: Take KLCC LRT to KLCC Station for Petronas Twin Towers, then take Bus 171 to Batu Caves",
+                    "status": "pending"
+                },
+                {
+                    "id": "1.5",
+                    "content": "Day 2: Take Masjid Jamek LRT to Merdeka Square, then walk to Kuala Lumpur Tower",
+                    "status": "pending"
+                },
+                {
+                    "id": "1.6",
+                    "content": "Day 3: Take Pasar Seni LRT to National Museum, then take Bus 420 to Central Market",
+                    "status": "pending"
+                },
+                {
+                    "id": "1.7",
+                    "content": "Hotel Booking: Traders Hotel Kuala Lumpur (5-star) - Check-in: Day 1, Check-out: Day 4",
+                    "status": "pending"
+                },
+                {
+                    "id": "1.8",
+                    "content": "Payment Method: Bank Transfer - MYR 1000.00",
+                    "status": "pending"
+                }
+            ]
+        },
+        "2": {
+            "content": "Trip to Tokyo: Ticket Booking Initiated",
+            "status": "pending",
+            "due": "2026-12-31",
+            "subtasks": []
+        },
+        "3": {
+            "content": "Viva tomorrow - English",
+            "status": "pending",
+            "due": "Tomorrow",
+            "subtasks": []
+        },
+        "4": {
+            "content": "Build a Website Project",
+            "status": "pending",
+            "due": "No Due Date",
+            "subtasks": [
+                {
+                    "id": "4.1",
+                    "content": "Plan Website Layout and Design",
+                    "status": "pending"
+                },
+                {
+                    "id": "4.2",
+                    "content": "Develop Website Content and Features",
+                    "status": "pending"
+                },
+                {
+                    "id": "4.3",
+                    "content": "Test and Deploy the Website",
+                    "status": "pending"
+                }
+            ]
+        },
+        "5": {
+            "content": "Meeting",
+            "status": "pending",
+            "due": "Today, 9:30 PM",
+            "subtasks": []
+        }
+    }
+}
